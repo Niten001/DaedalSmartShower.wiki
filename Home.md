@@ -2,7 +2,7 @@ Welcome to the wiki for the Daedal Smart Shower software repository. This wiki c
 
 ## Contents
 #### Documentation
-- index.js
+- [index.js](https://github.com/Niten001/DaedalSmartShower/wiki/index.js)
 
 #### Dependencies
 
