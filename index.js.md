@@ -7,4 +7,6 @@ This file contains the code for the entry point of this repository, this file se
 ## Global Variables
 | Title | Description |
 | --- | --- |
-|  |  |
+| express | Provides an entry point for the express library. |
+| app | Initiates a new express object and represents that object. |
+| parser | Provides an entry point for the body-parser library. |
