@@ -5,6 +5,8 @@ Welcome to the wiki for the Daedal Smart Shower software repository. This wiki c
 - [index.js](https://github.com/Niten001/DaedalSmartShower/wiki/index.js)
 
 #### Dependencies
+- [express](https://www.npmjs.com/package/express)
+- [body-parser](https://www.npmjs.com/package/body-parser)
 
 ## Format
 ```
